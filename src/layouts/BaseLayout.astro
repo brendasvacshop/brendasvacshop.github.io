@@ -1,0 +1,85 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  currentPage: string;
+}
+
+const { title, currentPage } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const navItems = [
+  { label: 'Home', href: `${base}/`, path: '/' },
+  { label: 'Sales', href: `${base}/sales/`, path: '/sales/' },
+  { label: 'Repairs', href: `${base}/repairs/`, path: '/repairs/' },
+  { label: 'Rentals', href: `${base}/rentals/`, path: '/rentals/' },
+  { label: 'Specials and Coupons', href: `${base}/specials-and-coupons/`, path: '/specials-and-coupons/' },
+  { label: 'Awards', href: `${base}/awards/`, path: '/awards/' },
+  { label: 'Contact', href: `${base}/contact/`, path: '/contact/' },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="icon" href={`${base}/favicon.ico`} />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title} - Brenda's Vac Shop</title>
+  </head>
+  <body>
+    <header class="banner">
+      <div class="container">
+        <div class="navbar">
+          <a class="navbar-brand" href={`${base}/`}>Brenda's Vac Shop</a>
+          <nav class="nav-main">
+            <ul>
+              {navItems.map((item) => (
+                <li class={currentPage === item.path ? 'active' : ''}>
+                  <a href={item.href}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="jumbotron" style={`background-image: url("${base}/images/jumbotron-bg.jpg")`}>
+      <a href={`${base}/`}><img src={`${base}/images/brendas-logo.png`} alt="Brenda's Vac Shop" width="300" height="300" /></a>
+    </div>
+
+    <div class="wrap container">
+      <div class="content-row">
+        <main class="main-content">
+          <slot />
+        </main>
+        <aside class="sidebar">
+          <section class="widget">
+            <h3>Thorndale</h3>
+            <p class="vcard">
+              <a href={`${base}/`}>Brenda's Vac Shop</a><br />
+              <span>51 North Bailey Road</span><br />
+              <span>Thorndale</span>,
+              <span>PA</span>
+              <span>19372</span><br />
+              <span>(610) 384-6001</span>
+            </p>
+          </section>
+          <section class="widget">
+            <p>Wednesday, Thursday &amp; Friday:<br />
+            8:30AM – 5:00PM</p>
+            <p>Saturday:<br />
+            8:30AM – 1:00PM</p>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <footer class="site-footer container">
+      <p>&copy; 2026 Brenda's Vac Shop</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Sales" currentPage="/sales/">
+  <div class="page-header">
+    <h1>Sales</h1>
+  </div>
+  <div class="entry-content">
+    <p><strong>NEW MACHINES</strong><br />
+    Brenda's Vac Shop sells a comprehensive line of new quality vacuums from the following companies:<br />
+    Miele™ • Sebo™ • Panasonic™ • Sanitaire™ • ProTeam™<br />
+    <a href={`${base}/images/vacuums-2.jpeg`}><img class="alignright" alt="vacuums-2" src={`${base}/images/vacuums-2-222x300.jpeg`} width="222" height="300" /></a><br />
+    Check out some videos of the smooth handling of Miele brand vacuums&nbsp;<a href="http://www.youtube.com/watch?v=Ecf6kSjMvcE">here</a>&nbsp;and&nbsp;<a href="http://www.youtube.com/watch?v=BAkE3pgXyzE">here</a>!</p>
+
+    <p><strong>REBUILT MACHINES</strong><br />
+    We also rebuild and sell vacuums from brands such as:<br />
+    Electrolux™ • Rainbow™.</p>
+
+    <p><strong>ACCESSORIES</strong><br />
+    Our comprehensive inventory of cleaning accessories includes competitively priced belts, bags, hoses, carpet cleaners, fresheners, and shampoos.&nbsp; We also offer the Miele Cleaning Essentials line of household cleaners.</p>
+
+    <p><strong>SHIPPING AVAILABLE</strong><br />
+    While we love to have you visit our stores, we can ship any product purchased by credit card.&nbsp; There is an additional $10 charge plus shipping costs for any item you need sent to you.<br />
+    <a href={`${base}/images/vacuums.jpeg`}><img class="alignright" alt="vacuums" src={`${base}/images/vacuums-225x300.jpeg`} width="225" height="300" /></a></p>
+
+    <p><strong>Allergy/Asthma Relief</strong><br />
+    If you are like many allergy and asthma sufferers, you are very sensitive to dust, especially dust mite allergens.&nbsp; Brenda's Vac Shop can help you.&nbsp; We offer vacuums designed to manage dust mite allergens, like Miele™ and Sebo™.&nbsp; These brands offer filters or sealed systems on an array of machines that meet HEPA (High Efficiency Particulate Air) specifications.</p>
+
+    <p>We also carry brands with HEPA-type filters (such as Panasonic™, and Sanitaire™), which don't meet the stringent HEPA specs, but provide a much cleaner air environment than standard filtration systems.</p>
+  </div>
+</BaseLayout>

@@ -38,6 +38,12 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## 🚀 Deployment
+
+This site is automatically deployed to GitHub Pages via GitHub Actions. Every push to the `main` branch triggers a build and deploy. You can also trigger a deploy manually from the Actions tab using `workflow_dispatch`.
+
+**Live site:** https://tjnicolaides.github.io/brendasvacshop
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).

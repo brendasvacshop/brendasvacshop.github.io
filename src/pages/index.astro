@@ -1,17 +1,16 @@
 ---
-
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Home" currentPage="/">
+  <div class="page-header">
+    <h1>Home</h1>
+  </div>
+  <div class="entry-content">
+    <p>Do you need a quality,&nbsp;new vacuum cleaner&nbsp;,&nbsp;accessories&nbsp;or&nbsp;repairs&nbsp;to your current machine?&nbsp; Our locally owned and operated business offers new and rebuilt vacuum cleaners as well as affordable accessories and repairs.&nbsp; We now have two store locations (listed below).</p>
+    <p>We carry a wide variety of vacuum cleaners from top name brands such as Miele™ and Sebo™. We also repair any type of vacuum from name brand manufacturers such as Dirt Devil™ to Rainbow™.&nbsp; Our store sells a full line of replacement parts and accessories, including belts, bags, hoses, carpet cleaners &amp; fresheners, and the Miele™ Cleaning Essentials product line.</p>
+    <p>Our small business has been meeting the cleaning needs for the community in and around Chester County since 1937!&nbsp; In a time when most businesses are part of an impersonal national chain, we still provide the friendliness and reliability of the corner store.&nbsp; Our knowledgeable and friendly staff provides excellent service, whether you are buying a new vacuum cleaner or having your old one repaired.</p>
+    <p>Stop by today and check out our wide vacuum selection or&nbsp;<a href={`${base}/contact/`}>contact us</a>&nbsp;for an estimate on vacuum repairs!&nbsp; Let Brenda's Vac Shop Inc. be your only choice for expert vacuum sales, service, and repairs.</p>
+  </div>
+</BaseLayout>

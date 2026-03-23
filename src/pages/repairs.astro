@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Repairs" currentPage="/repairs/">
+  <div class="page-header">
+    <h1>Repairs</h1>
+  </div>
+  <div class="entry-content">
+    <p>Our current owner, Brenda, has been repairing vacuums for&nbsp;32 years.&nbsp; She personally trains every one of our employees to ensure that your repairs are completed in an accurate, cost-efficient, and timely manner.&nbsp; We can repair virtually any brand of vacuum (and we'll let you know if it would be less expensive to purchase a new or rebuilt machine).</p>
+    <p><a href={`${base}/images/brenda-repairs.jpeg`}><img class="alignnone" alt="brenda-repairs" src={`${base}/images/brenda-repairs-300x225.jpeg`} width="300" height="225" /></a></p>
+  </div>
+</BaseLayout>
