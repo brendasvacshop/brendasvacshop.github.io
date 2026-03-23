@@ -61,7 +61,9 @@ strong {
 .banner {
   width: 100%;
   margin: 20px 0 0;
-  background-color: transparent;
+  background-color: #478F54;
+  position: relative;
+  z-index: 10;
 }
 
 .navbar {
